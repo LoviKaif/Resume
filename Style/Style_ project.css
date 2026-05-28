@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #fdf5f5;
+    color: #333;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Шапка (суцільний чорний фон) */
+.site-header, .site-footer {
+    background-color: #000000;
+    color: white;
+}
+
+.site-header {
+    padding: 20px 0;
+}
+
+.header-content, .footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-left .tech-bg {
+    max-width: 250px;
+    border-radius: 5px;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    text-align: right;
+}
+
+.header-right h1 {
+    font-family: 'Caveat', cursive;
+    font-size: 2.5rem;
+    color: #ffffff;
+    line-height: 1.1;
+    margin-bottom: 5px;
+}
+
+.header-title-only {
+    flex-grow: 1;
+    justify-content: flex-end;
+}
+
+/* Основний контент */
+main {
+    padding: 30px 0;
+}
+
+.section {
+    margin-bottom: 30px;
+}
+
+.section-title {
+    font-family: 'Caveat', cursive;
+    font-size: 2.2rem;
+    color: #000000;
+    margin-bottom: 10px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* Темні блоки для контенту (суцільний чорний) */
+.box {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    font-size: 0.9rem;
+}
+
+.box p {
+    margin-bottom: 10px;
+}
+.box p:last-child {
+    margin-bottom: 0;
+}
+
+/* Унікальні стилі другої сторінки */
+.logos-grid {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.logos-grid img {
+    max-width: 30%;
+}
+
+.logos-desc {
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Caveat', cursive;
+    font-size: 1.3rem;
+    padding: 0 10px;
+    color: #ffffff;
+}
+
+.mockup-box {
+    text-align: center;
+}
+
+.mockup-img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+/* Посилання / Кнопки */
+.link-next {
+    margin-top: 20px;
+}
+
+.link-next.justify-center {
+    text-align: center;
+}
+
+.link-next a {
+    font-family: 'Caveat', cursive;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.link-next a:hover {
+    text-decoration: underline;
+}
+
+.btn-back {
+    display: inline-block;
+    background-color: #000000;
+    color: white !important;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 1.2rem !important;
+}
+
+/* foter */
+.site-footer {
+    padding: 20px 0;
+}
+
+.footer-content {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9rem;
+}
+
+.copyright {
+    font-weight: bold;
+}
+
+.socials {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icons img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+}
